@@ -1,0 +1,6 @@
+{
+  "name": "Intl Web Component Translator",
+  "description": "Plain JS, HTML5, and CSS Web Component for translating webpage DOM elements, attributes, and dynamic text using the modern Intl API and t() function.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
